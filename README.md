@@ -1,18 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1020,45:1d4ed8,100:06b6d4&amp;height=210&amp;section=header&amp;text=Hey,%20I'm%20Ariff&amp;fontSize=52&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Fullstack%20Developer%20%7C%20Backend%20Developer%20%7C%20Software%20Engineer&amp;descSize=15&amp;descAlignY=59" width="100%" alt="Hey, I'm Ariff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1020,45:1d4ed8,100:06b6d4&amp;height=210&amp;section=header&amp;text=Hey,%20I'm%20Mosyahi&amp;fontSize=52&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Fullstack%20Developer%20%7C%20Backend%20Developer%20%7C%20Software%20Engineer&amp;descSize=15&amp;descAlignY=59" width="100%" alt="Hey, I'm Mosyahi" />
 
 **Fullstack Developer · Backend Developer · Software Engineer**
 
 `Web Development` · `REST API` · `Database` · `Linux Server` · `Learning Flutter`
 
 <br />
-
-<a href="https://mochsyarifhidayat.my.id"><img src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
-<a href="https://linkedin.com/in/mochsyarifhidayat13"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/mosyahizuku"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
-
-<br /><br />
 
 <img src="https://komarev.com/ghpvc/?username=mosyahi&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/mosyahi?label=Followers&amp;style=flat&amp;color=0891b2" alt="Followers" />
@@ -68,8 +62,6 @@ Web & backend developer. Sehari-hari banyak pegang **PHP, Laravel, CodeIgniter, 
 ---
 
 <div align="center">
-
-Kalau mau ngobrol soal web, backend, atau project, bisa lewat [LinkedIn](https://linkedin.com/in/mochsyarifhidayat13).
 
 <sub>Makasih udah mampir. ☕</sub>
 
