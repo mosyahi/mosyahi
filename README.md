@@ -14,7 +14,9 @@
 
 ---
 
-### Featured Open-Source — [MyDevice](https://github.com/mosyahi/mydevice)
+### Featured Open-Source
+
+#### 1. [MyDevice](https://github.com/mosyahi/mydevice)
 
 <div align="center">
 
@@ -33,6 +35,28 @@ Lightweight, open-source Windows desktop suite for **real-time hardware monitori
 | **NSIS Installer (`.exe`)** | `2.75 MB` LTO-optimized Windows x64 setup | [MyDevice_2.7.0_x64-setup.exe](https://github.com/mosyahi/mydevice/releases/download/v2.7.0/MyDevice_2.7.0_x64-setup.exe) |
 | **MSI Installer (`.msi`)** | `3.69 MB` enterprise-ready Windows Installer | [MyDevice_2.7.0_x64_en-US.msi](https://github.com/mosyahi/mydevice/releases/download/v2.7.0/MyDevice_2.7.0_x64_en-US.msi) |
 | **Verification & Releases** | SHA-256 checksums, changelog & source code | [SHA256SUMS.txt](https://github.com/mosyahi/mydevice/releases/download/v2.7.0/SHA256SUMS.txt) · [All Releases](https://github.com/mosyahi/mydevice/releases/latest) |
+
+<br />
+
+#### 2. [JaboTransit](https://github.com/mosyahi/jabotransit)
+
+<div align="center">
+
+<a href="https://jabotransit.vercel.app"><img src="https://img.shields.io/badge/Live%20App-jabotransit.vercel.app-10b981?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live App" /></a>
+<a href="https://github.com/mosyahi/jabotransit/stargazers"><img src="https://img.shields.io/github/stars/mosyahi/jabotransit?style=flat-square&amp;color=2563eb" alt="GitHub Stars" /></a>
+<img src="https://img.shields.io/badge/Next.js%2015%20%2B%20TypeScript-0f172a?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js 15 + TypeScript" />
+<img src="https://img.shields.io/badge/MapLibre%20GL%20%2B%20Supabase-1d4ed8?style=flat-square&amp;logo=supabase&amp;logoColor=3ECF8E" alt="MapLibre GL + Supabase" />
+<img src="https://img.shields.io/badge/Offline%20PWA-0891b2?style=flat-square" alt="Offline PWA" />
+
+</div>
+
+Open-source **multimodal Jabodetabek public transit planner & offline PWA** covering **8 transit modes** (100% KRL Commuter Line, MRT Jakarta, LRT Jabodebek, LRT Jakarta, Transjakarta BRT 1–14, Transjabodetabek, KA Bandara & Mikrotrans JAK) across **192 core stations/hubs + 7,045 official GTFS stops** — featuring **100% client-side multi-stop routing (`A → B → C`)**, **interactive SVG Schematic Rail Map**, **local GPS arrival alarm**, **covered-walkway rain routing**, **JakLingko fare estimation**, and **real-time community reports** with zero paid API keys (`~165 kB` First Load JS).
+
+| Resource | Details | Link |
+| :--- | :--- | :--- |
+| **Live Web App (PWA)** | Installable on Android & iOS, works offline underground | [jabotransit.vercel.app](https://jabotransit.vercel.app) |
+| **Help Center & Board** | Usage guide, FAQ, moderated suggestion board & feedback | [jabotransit.vercel.app/bantuan](https://jabotransit.vercel.app/bantuan) |
+| **Source Code** | Next.js 15, MapLibre GL JS, GTFS pipeline & Supabase RLS | [github.com/mosyahi/jabotransit](https://github.com/mosyahi/jabotransit) |
 
 ---
 
