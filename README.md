@@ -30,11 +30,11 @@
 
 Lightweight, open-source Windows desktop suite for **real-time hardware monitoring**, **multi-threaded storage & dev-cache cleaning** (`jwalk` + `BLAKE3` + `rayon`), and **local security auditing** — built with **Rust & Tauri v2** + **React / TypeScript / Tailwind v4** with zero telemetry and zero ads (`~15.5 MB` core RAM, `~0.1–0.3%` steady-state CPU).
 
-| Distribution (`v2.7.0`) | Details | Download |
+| Distribution (Latest) | Details | Download |
 | :--- | :--- | :--- |
-| **NSIS Installer (`.exe`)** | `2.75 MB` LTO-optimized Windows x64 setup | [MyDevice_2.7.0_x64-setup.exe](https://github.com/mosyahi/mydevice/releases/download/v2.7.0/MyDevice_2.7.0_x64-setup.exe) |
-| **MSI Installer (`.msi`)** | `3.69 MB` enterprise-ready Windows Installer | [MyDevice_2.7.0_x64_en-US.msi](https://github.com/mosyahi/mydevice/releases/download/v2.7.0/MyDevice_2.7.0_x64_en-US.msi) |
-| **Verification & Releases** | SHA-256 checksums, changelog & source code | [SHA256SUMS.txt](https://github.com/mosyahi/mydevice/releases/download/v2.7.0/SHA256SUMS.txt) · [All Releases](https://github.com/mosyahi/mydevice/releases/latest) |
+| **NSIS Installer (`.exe`)** | LTO-optimized Windows x64 setup | [Download Latest `.exe`](https://github.com/mosyahi/mydevice/releases/latest) |
+| **MSI Installer (`.msi`)** | Enterprise-ready Windows Installer | [Download Latest `.msi`](https://github.com/mosyahi/mydevice/releases/latest) |
+| **Verification & Releases** | SHA-256 checksums, changelog & source code | [SHA256SUMS.txt](https://github.com/mosyahi/mydevice/releases/latest/download/SHA256SUMS.txt) · [All Releases](https://github.com/mosyahi/mydevice/releases) |
 
 <br />
 
